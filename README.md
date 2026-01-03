@@ -2,6 +2,8 @@
 
 Сервис для управления пользователями, реализующий регистрацию, авторизацию и контроль доступа.
 
+Frontend (Android-приложение): [https://github.com/milasuguru/user-management-android]
+
 ## Стек технологий
 - Язык: TypeScript
 - Фреймворк: Express.js
